@@ -1,0 +1,1530 @@
+{
+  "package_id": "foot_integrated_clean_20261209",
+  "layout": "Original ten program entries plus three change documents at ZIP root.",
+  "expected_top_level": [
+    "FootFrame.py",
+    "a4_detect",
+    "auto_foot_a4.py",
+    "best.pt",
+    "requirements.txt",
+    "run_all.py",
+    "shoe_images",
+    "shoe_recommender.py",
+    "shoes_db.csv",
+    "video_to_dense.py",
+    "변경내역_원본대비.html",
+    "변경내역_원본대비.md",
+    "원본대비_파일비교.json"
+  ],
+  "parent_package": "Foot_Frame_Benchmark_V2.zip",
+  "parent_package_sha256": "5178a0d18511e775805e44f9a92415543588df5ede29675eed51c4527b6d5ad0",
+  "measurement_baseline": "foot_integrated_5가지수정.zip",
+  "measurement_baseline_sha256": "46afe51d228326369f5df6c57ca1bcd16fc34cb2eed0423951eba053897b4975",
+  "changes": [
+    "arch model moved to best.pt without byte changes",
+    "benchmark and outline helpers relocated into a4_detect/_pipeline",
+    "imports, runtime paths and recursive source logging adjusted",
+    "notebook provided separately; tests omitted; change docs at ZIP root",
+    "Change documents moved to ZIP root",
+    "100-frame condition only, including legacy Colab callers; report wording updated"
+  ],
+  "preserved": [
+    "GPU SIFT and CPU retry",
+    "sequential matching and reduced MVS settings",
+    "measurement, uniform scaling and recommendation algorithms"
+  ],
+  "not_changed": [
+    "midfoot height sampling position",
+    "heel coverage quality warnings"
+  ],
+  "files": [
+    {
+      "path": "FootFrame.py",
+      "bytes": 98217,
+      "sha256": "efde88a81640d9a5e4b1473172bdc65cccb270f878a62c399b5542c1e36a5451"
+    },
+    {
+      "path": "a4_detect/README.md",
+      "bytes": 3922,
+      "sha256": "a44f7d1f51a231e0dc47aca08ba55b7f16f09ce674c23a4dd26c88af83f94de7"
+    },
+    {
+      "path": "a4_detect/_pipeline/benchmark_frames.py",
+      "bytes": 28382,
+      "sha256": "b2b637d4e78530ff57801a87d0d279234cc8b6804c3f1478d24999947d0cb9a0"
+    },
+    {
+      "path": "a4_detect/_pipeline/benchmark_legacy_report.py",
+      "bytes": 9146,
+      "sha256": "b7bc2b026f8875f7255106ed3858baef3a71d7eff73e6e67dad6761c2a0d07eb"
+    },
+    {
+      "path": "a4_detect/_pipeline/benchmark_metrics.py",
+      "bytes": 4155,
+      "sha256": "c99912118a4dd2241a9cba73063bd3145090a9fa53de5e3fde6b1ee334d69df9"
+    },
+    {
+      "path": "a4_detect/_pipeline/benchmark_report.py",
+      "bytes": 29262,
+      "sha256": "4651fd3923ce948403f841a4aaa8a9d80a757fa40c35f3708edf5ce6629c9663"
+    },
+    {
+      "path": "a4_detect/_pipeline/outline_cleanup.py",
+      "bytes": 4131,
+      "sha256": "89a34827281fc9baa6f4f3a9654941522d46c51c8421e61a810229b59ce1335b"
+    },
+    {
+      "path": "a4_detect/a4_core/a4_canny_compare/base.py",
+      "bytes": 2816,
+      "sha256": "3e49a455982e8e97b388137c1722c64ba72f6f96bc0e44c4552f7f268f32532d"
+    },
+    {
+      "path": "a4_detect/a4_core/a4_light/run.py",
+      "bytes": 2273,
+      "sha256": "98fca19bf8b9ff029ba6947a2323d8bd1c50b4b18107796e3f6b5570628c92ce"
+    },
+    {
+      "path": "a4_detect/a4_core/compare_geometry.py",
+      "bytes": 5433,
+      "sha256": "41d07a178f699f5cef31abbbee8c6ddb8553854becc03ca266da0eedfa3fb627"
+    },
+    {
+      "path": "a4_detect/a4_core/detector.py",
+      "bytes": 16118,
+      "sha256": "43a1f00f21ff03cbab37591c5e1a4cf83d487643f8a11e43cbe10170350d918f"
+    },
+    {
+      "path": "a4_detect/a4_core/foot_compare_1128/original/FootFrame.py",
+      "bytes": 83475,
+      "sha256": "df03257261e898e4f5902b4454067fe35a937b3dda2f89da9d5bbbc3df70d3fd"
+    },
+    {
+      "path": "a4_detect/a4_detect.py",
+      "bytes": 6848,
+      "sha256": "1ee68297ee7d9405e562c00c58dd435b40c06263c1248e2b1e5bb1b20e0dab1f"
+    },
+    {
+      "path": "auto_foot_a4.py",
+      "bytes": 30936,
+      "sha256": "2fea4efc894d0b1d01c8321fa06fcf74c3473cdd344635aa17ac684611d772ee"
+    },
+    {
+      "path": "best.pt",
+      "bytes": 54902229,
+      "sha256": "54586cd12ba77cec134ed004ffcd5156878229d64ebeca0a969296f560b2cc5c"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 208,
+      "sha256": "381785e0bf7f906926fd3161822210715ce182443ffa126af4274f6811e62345"
+    },
+    {
+      "path": "run_all.py",
+      "bytes": 47855,
+      "sha256": "c9b712726fe24d1ec573607a2d9880d54daf2c078f3d055dfff6a09737b608bc"
+    },
+    {
+      "path": "shoe_images/101.jpg",
+      "bytes": 111490,
+      "sha256": "58e8dcf986636f6ebcb9bfe300bc5736a45a9a1ec9f60e2743f69a5b4ddd081e"
+    },
+    {
+      "path": "shoe_images/102.jpg",
+      "bytes": 31467,
+      "sha256": "25c1ea1eddcf6537829c266e330f1eed255e76640a22213154a6dadae69dbedb"
+    },
+    {
+      "path": "shoe_images/103.jpg",
+      "bytes": 30130,
+      "sha256": "dd86401f33555694cd8a91f968fcd7728da00ad9ba00be380b6d20703bedb759"
+    },
+    {
+      "path": "shoe_images/104.jpg",
+      "bytes": 46808,
+      "sha256": "a8dfd3dd3cd3fdb397b16e41c95f1c5663e85aad7d6406c700a709d2fe7fd7ac"
+    },
+    {
+      "path": "shoe_images/105.jpg",
+      "bytes": 33619,
+      "sha256": "e774a03e94b03aeeb5aad6638f81f46db0bc0ed5ba46a0ee82420c4061214111"
+    },
+    {
+      "path": "shoe_images/106.jpg",
+      "bytes": 96478,
+      "sha256": "c25bf2294b1580cf610633a93fa82cdd9be3eb3b5f1b32b6357ba46675dcb8f9"
+    },
+    {
+      "path": "shoe_images/107.jpg",
+      "bytes": 38153,
+      "sha256": "08a8540f8989b1b7078401c197d0bf2367a3c6541c51f6fcc4401267f6dfedc9"
+    },
+    {
+      "path": "shoe_images/108.jpg",
+      "bytes": 34130,
+      "sha256": "938d530158f4aa47a90f67433f74c1904043095d8e21ba97d6993469fcd6de41"
+    },
+    {
+      "path": "shoe_images/109.jpg",
+      "bytes": 25797,
+      "sha256": "b548c5f0609ba6c60082cb3ec61f24fed5016e0e63bd0e7ec6d7f5bd4ccdd3e2"
+    },
+    {
+      "path": "shoe_images/110.jpg",
+      "bytes": 31103,
+      "sha256": "26b23e23fde371b1660b2f9dd90e58c7c616c29187918ee3feee25a51f64cb34"
+    },
+    {
+      "path": "shoe_images/111.jpg",
+      "bytes": 26236,
+      "sha256": "20a160f4707c09cbe57c78c6299e841b345fb0b4ce44595f025585ca2078f76f"
+    },
+    {
+      "path": "shoe_images/112.jpg",
+      "bytes": 38442,
+      "sha256": "5793c1bd3cdb8fe3c045082f9b7eaf65c784deba8735087df83c41906e74e7b3"
+    },
+    {
+      "path": "shoe_images/113.jpg",
+      "bytes": 29145,
+      "sha256": "61e012fd09945f39be7e6a883275f4bb69284d8b60adc77a9a430aa904decaa4"
+    },
+    {
+      "path": "shoe_images/114.jpg",
+      "bytes": 82875,
+      "sha256": "3ecb5372b9be65ab9843f09ebe6dc1f3d1a150b6ce1e8f657ab2c00ca998b6e3"
+    },
+    {
+      "path": "shoe_images/115.jpg",
+      "bytes": 36638,
+      "sha256": "401e4644b019a304f111149d5158810168bb195c2ae7b61ae5048d2461876386"
+    },
+    {
+      "path": "shoe_images/116.jpg",
+      "bytes": 43135,
+      "sha256": "e89da771aedd95d6115a624b81de9be6052818e03e79badf0329668009a4ff11"
+    },
+    {
+      "path": "shoe_images/117.jpg",
+      "bytes": 24109,
+      "sha256": "b36bcefa5504e823388a88538507ceac521eb17d7aa42aaaa63e019b6d67ba5a"
+    },
+    {
+      "path": "shoe_images/118.jpg",
+      "bytes": 42340,
+      "sha256": "6a11d25d99145fa6e96b2a562fea9240fc5f67b69dc4ad382b18fc9c0544a2d6"
+    },
+    {
+      "path": "shoe_images/119.jpg",
+      "bytes": 36798,
+      "sha256": "eeca413904e08643849dd588b8c6caee8ffa050c85670d1dda13dbb97ffc2619"
+    },
+    {
+      "path": "shoe_images/120.jpg",
+      "bytes": 45929,
+      "sha256": "c5e919162a8aa41c0e84f711942018d5cedf2f704fb384e0de70c6b041e2a6fa"
+    },
+    {
+      "path": "shoe_images/121.jpg",
+      "bytes": 29760,
+      "sha256": "6421b611c81705f039c140f4f0bb7327a962c0abd45cbe4c2f7626b600b58953"
+    },
+    {
+      "path": "shoe_images/122.jpg",
+      "bytes": 40713,
+      "sha256": "c0f9729a081c489c3549d4a2eb4d1be0c8a9990e1a0239dd6f9a26f97b95e446"
+    },
+    {
+      "path": "shoe_images/123.jpg",
+      "bytes": 51263,
+      "sha256": "878e3e37969e8ef5c8ba68084f2c64cd5636bba2a654473b9724773c3aa33c8a"
+    },
+    {
+      "path": "shoe_images/124.jpg",
+      "bytes": 45581,
+      "sha256": "1a8ad774b63cf8cd65a5766f79e461053ef63f7a3b73641938956edaa58e9446"
+    },
+    {
+      "path": "shoe_images/125.jpg",
+      "bytes": 37170,
+      "sha256": "958790011b02af7fb14816eefa481149d293059a7be2a0a0613394d9d3424b5f"
+    },
+    {
+      "path": "shoe_images/126.jpg",
+      "bytes": 30928,
+      "sha256": "019f56cb4a8dc75b670f1bc44eb4f15401fd987092bca3b4b1d318505dc4e543"
+    },
+    {
+      "path": "shoe_images/127.jpg",
+      "bytes": 23188,
+      "sha256": "deded05cd84fbef86c50d451c513ca309b4bb827203b9d0e6d3ef0780b8d5918"
+    },
+    {
+      "path": "shoe_images/128.jpg",
+      "bytes": 25317,
+      "sha256": "7b4de244bf2bd3f63105a8c0a64e2e7372cd6a331aca7066a3f71ccfde7f95b9"
+    },
+    {
+      "path": "shoe_images/129.jpg",
+      "bytes": 32365,
+      "sha256": "535ed70794e58966743913063673338086e0332794310a0ba7fcf1048095650f"
+    },
+    {
+      "path": "shoe_images/130.jpg",
+      "bytes": 28016,
+      "sha256": "c27f152920979fcf54c8f88fc7064d9d48a576b12941e64d040d109e491cc188"
+    },
+    {
+      "path": "shoe_images/131.jpg",
+      "bytes": 25693,
+      "sha256": "6102f700f7f9b1518d01adf5ae4f8c4c008bc3a5bc5b68115175eb723665ae7b"
+    },
+    {
+      "path": "shoe_images/132.jpg",
+      "bytes": 41910,
+      "sha256": "eccfe5de7fdaba0f61e04f0c837e9a0b62c8a87b8648378ac7a0c3b83d6c919e"
+    },
+    {
+      "path": "shoe_images/133.jpg",
+      "bytes": 38274,
+      "sha256": "a3cb929ceb9620aebcdbc423d5a5b1f27b4838d7dbfb278f18add512fd5b373f"
+    },
+    {
+      "path": "shoe_images/134.jpg",
+      "bytes": 46651,
+      "sha256": "3fc90900978a6b9e066f49865dd8a63c70bcb9b0ef7aec7a475211a2a4d8d639"
+    },
+    {
+      "path": "shoe_images/135.jpg",
+      "bytes": 31883,
+      "sha256": "31cabbe95a14bebae8b189ec06d442fbd0c94caa14d6be2e4bddb4d8222d86d5"
+    },
+    {
+      "path": "shoe_images/136.jpg",
+      "bytes": 28493,
+      "sha256": "0a9fa30badbdca48050f2c3ee97911d2bc5648348f62966dc3ca3164323ca2d3"
+    },
+    {
+      "path": "shoe_images/137.jpg",
+      "bytes": 37122,
+      "sha256": "26a5b65a04e9681ff3167acf88633d56381ce9dae762feb83adb890fed0dc32e"
+    },
+    {
+      "path": "shoe_images/138.jpg",
+      "bytes": 137298,
+      "sha256": "2c62ad2d33890d912af2296a98e5c3308cd137f4a2f411516034a365e6012841"
+    },
+    {
+      "path": "shoe_images/139.jpg",
+      "bytes": 29246,
+      "sha256": "1feb373e558ebc7b486d8c103b8b647bdaa46b87a39ce28c9fb69b22f7b567f4"
+    },
+    {
+      "path": "shoe_images/140.jpg",
+      "bytes": 22726,
+      "sha256": "19562e7d3fd747f76a3fb6929acd2f1ea23298d419794b598f1f2c9bf06274b8"
+    },
+    {
+      "path": "shoe_images/141.jpg",
+      "bytes": 17346,
+      "sha256": "83066c4ff2a978f324cdf2ae341be9155664b009a1ef415f147d2de88ca5f8a3"
+    },
+    {
+      "path": "shoe_images/142.jpg",
+      "bytes": 26024,
+      "sha256": "1ed3ad18066fb5c1903c375da1be01997fb3d813c67250b27a93a6e745270c40"
+    },
+    {
+      "path": "shoe_images/143.jpg",
+      "bytes": 23720,
+      "sha256": "3872be05bf8f2b3fb3315917304a0502e615ee51d0361d8d82eb8d056adc84e5"
+    },
+    {
+      "path": "shoe_images/144.jpg",
+      "bytes": 25201,
+      "sha256": "90b4e67c59b09b1bb39325f8b6f15c1cdb54ab4c53f7cfcf4446e644c84357dd"
+    },
+    {
+      "path": "shoe_images/145.jpg",
+      "bytes": 22999,
+      "sha256": "a535254dd68e4ebced04fa76919a964feea80f6eb68be6ea7e81cc6587179817"
+    },
+    {
+      "path": "shoe_images/146.jpg",
+      "bytes": 18134,
+      "sha256": "2a583bbb79c87ede680ff9d3f4d7c27a82c096b16ff9baf254f938e5d97bbb97"
+    },
+    {
+      "path": "shoe_images/147.jpg",
+      "bytes": 22709,
+      "sha256": "ff9e2ddac21a1b74d644bf7ff3b0994c84789ba6a5bcc9ab71849b35bc2bd8c2"
+    },
+    {
+      "path": "shoe_images/148.jpg",
+      "bytes": 34184,
+      "sha256": "800466bf9774984a820f99dafba1dbcac8bc5b6a2699a8bcaba75544f594f603"
+    },
+    {
+      "path": "shoe_images/149.jpg",
+      "bytes": 32894,
+      "sha256": "b5204204756f70a8a6f554929ea6b8c13fcee3f82aad4f42d66bf9f9c6aef9b9"
+    },
+    {
+      "path": "shoe_images/150.jpg",
+      "bytes": 82875,
+      "sha256": "3ecb5372b9be65ab9843f09ebe6dc1f3d1a150b6ce1e8f657ab2c00ca998b6e3"
+    },
+    {
+      "path": "shoe_images/151.jpg",
+      "bytes": 20549,
+      "sha256": "f5e1362c5383f9260e87c138910d16906f31acf12c0c6aa797c8c4626f4cc259"
+    },
+    {
+      "path": "shoe_images/152.jpg",
+      "bytes": 20377,
+      "sha256": "43bfdc486d45b1068cc06f3fb07e56ae2cb7debd446d9d7beca4d82cb8e4dd05"
+    },
+    {
+      "path": "shoe_images/153.jpg",
+      "bytes": 18988,
+      "sha256": "83a282f8c394dc8502eb0b1dff737cb887fc21f39fa51b9f4e3e38fdf1003a28"
+    },
+    {
+      "path": "shoe_images/154.jpg",
+      "bytes": 19356,
+      "sha256": "e8e3e887322d8b20a7ca79df476fda84a0de5d9d9d1f80697b25c38a978b252f"
+    },
+    {
+      "path": "shoe_images/155.jpg",
+      "bytes": 26095,
+      "sha256": "87d7888d122bb5586d44cbd988ed5dffc2efc6b80e9f412da14deb97d5f38a35"
+    },
+    {
+      "path": "shoe_images/156.jpg",
+      "bytes": 31171,
+      "sha256": "201f97b96acd05039acd4b93420a59cbd3d07f67fb5b995bd5f6117575916886"
+    },
+    {
+      "path": "shoe_images/157.jpg",
+      "bytes": 30486,
+      "sha256": "f30da3ee58396bc7525d391a969c966e366e0f9750dc5fdc40b6a113ce15094b"
+    },
+    {
+      "path": "shoe_images/158.jpg",
+      "bytes": 30013,
+      "sha256": "86d8a912aaa59c1bc5d69b817eafb8a8cc62a64d8f7bcbf66318ba631e5f39be"
+    },
+    {
+      "path": "shoe_images/159.jpg",
+      "bytes": 32730,
+      "sha256": "b6754e4bbe9764be7c6e99853c3134a85ebff013dfdc5d6a46e8f159deaba91a"
+    },
+    {
+      "path": "shoe_images/160.jpg",
+      "bytes": 32824,
+      "sha256": "067bb564d852474a1814ba111d1b03e5291393a49dab3b8dc21344a072b9f549"
+    },
+    {
+      "path": "shoe_images/161.jpg",
+      "bytes": 35313,
+      "sha256": "a98811d44590c0cd241ce47ce9e3aad1298c079686039425094c1fde7a7b78c8"
+    },
+    {
+      "path": "shoe_images/162.jpg",
+      "bytes": 31730,
+      "sha256": "96fbfdba6db446b7fad286ab4e30d33a40b8e493f58b93af03d5cc8e6d584557"
+    },
+    {
+      "path": "shoe_images/163.jpg",
+      "bytes": 80763,
+      "sha256": "6bae468dc891740842354f06c33ed00689fe93750aed2fbebda9bc15d2ff617a"
+    },
+    {
+      "path": "shoe_images/164.jpg",
+      "bytes": 21156,
+      "sha256": "304e8823d7b00a1e7dd4bd9e00ff6c73ccd07434800840c11bb0b28a047ac55b"
+    },
+    {
+      "path": "shoe_images/165.jpg",
+      "bytes": 26237,
+      "sha256": "f92eddecd80061d0c019e6c140ed37aca8254912ed6e221d1984477a2e92805a"
+    },
+    {
+      "path": "shoe_images/166.jpg",
+      "bytes": 32281,
+      "sha256": "7b897dfe27cc393d2b3982cace04def1f86ceb8dcbcfb35fbf0a78db935d113d"
+    },
+    {
+      "path": "shoe_images/167.jpg",
+      "bytes": 30036,
+      "sha256": "949e137d04e38e62fda82471b214ad334ef30b6c7946d13c087b3d841549a487"
+    },
+    {
+      "path": "shoe_images/168.jpg",
+      "bytes": 27505,
+      "sha256": "186fdd68955cc8afa09c5720d8c3aa0d35bbd381a8e7337ce5866f4706ac0173"
+    },
+    {
+      "path": "shoe_images/169.jpg",
+      "bytes": 24059,
+      "sha256": "feba38f5526a4e513bb8193cc094f41df760443f46ff9ef4ee3b0acb24e45a76"
+    },
+    {
+      "path": "shoe_images/170.jpg",
+      "bytes": 29615,
+      "sha256": "4a1ebd105909beb6ca89e4f2fa826f83f5ffccd85dce7bda47eebd5f2559a023"
+    },
+    {
+      "path": "shoe_images/171.jpg",
+      "bytes": 39151,
+      "sha256": "450aec527625f9946cd34fa9617db5c584ac17a986cbe70abccc19119270d77c"
+    },
+    {
+      "path": "shoe_images/172.jpg",
+      "bytes": 26554,
+      "sha256": "40b3519225f80868be37ccee1350b9da3aa6203c10c5e033da750857e984906c"
+    },
+    {
+      "path": "shoe_images/173.jpg",
+      "bytes": 22810,
+      "sha256": "53e03eaeba3dd291f3f594bcb49f17bdbf5618b9dace0d9ac04f780f51cb6c3e"
+    },
+    {
+      "path": "shoe_images/174.jpg",
+      "bytes": 38473,
+      "sha256": "884cd5a9b9be9be7909872f613189d745f2fc0189cda3d4affea6d794be331ae"
+    },
+    {
+      "path": "shoe_images/175.jpg",
+      "bytes": 43084,
+      "sha256": "ca9d396b5e1232d328b59e230766fe7d542a408a01a9da9387ba9049a7e9ff75"
+    },
+    {
+      "path": "shoe_images/176.jpg",
+      "bytes": 54759,
+      "sha256": "6ce2f18b7bc7ecd0a40bda67628c76b7eccda3664c27b2e7ac6f7165602b335f"
+    },
+    {
+      "path": "shoe_images/177.jpg",
+      "bytes": 88539,
+      "sha256": "1a10d3595cc57b898479d031aa28abad79630542c913e6026520ea0052411021"
+    },
+    {
+      "path": "shoe_images/178.jpg",
+      "bytes": 41015,
+      "sha256": "1402ae38615580e9965fcfd55620a30c72fa2fc68f10a4f608090697ca26ae08"
+    },
+    {
+      "path": "shoe_images/179.jpg",
+      "bytes": 38481,
+      "sha256": "f6c52307abebb12a6b08a4a0bc6685c91d84da03a099d8c622ad0546daaea5ca"
+    },
+    {
+      "path": "shoe_images/180.jpg",
+      "bytes": 50837,
+      "sha256": "9f969723d4d3ef59de572e62ce88ebfc7709efbcfe8d799f61ef18e032f89d6a"
+    },
+    {
+      "path": "shoe_images/181.jpg",
+      "bytes": 31333,
+      "sha256": "8913dae9625dd6b3ebef0afe00af35161ca44daa96c7879983996a69d9a5854a"
+    },
+    {
+      "path": "shoe_images/182.jpg",
+      "bytes": 44583,
+      "sha256": "cd4c51262f765f9e2b6cfe72b4d7999fbc365006ed49a76062fccfe830c5e249"
+    },
+    {
+      "path": "shoe_images/183.jpg",
+      "bytes": 37798,
+      "sha256": "67d6398c5359fdf5353e801281c31d195599c534c9fa44add908636608456239"
+    },
+    {
+      "path": "shoe_images/201.jpg",
+      "bytes": 32152,
+      "sha256": "c39425be351e874f158d217c37ae74af2c303b067fd81bbdf13227b3bf6c0694"
+    },
+    {
+      "path": "shoe_images/202.jpg",
+      "bytes": 52798,
+      "sha256": "221090d3afd180f1237de1b7b243303e992eed9a01208c30cbdc4eb389c66ebb"
+    },
+    {
+      "path": "shoe_images/203.jpg",
+      "bytes": 27447,
+      "sha256": "0cff862cceb0ebbdc008eb983c0fb097ed22cc5af0981a7c0a3da11d1b7d6ae8"
+    },
+    {
+      "path": "shoe_images/204.jpg",
+      "bytes": 44772,
+      "sha256": "de5f4f77284f01ba29e396eba6c1f38d49bd629b6c6dd87f66ebdb521de1c4e6"
+    },
+    {
+      "path": "shoe_images/205.jpg",
+      "bytes": 32394,
+      "sha256": "d4ef06e35daaf11c4410560023c541c1751d7b750b454133a34d6a502266b3e8"
+    },
+    {
+      "path": "shoe_images/206.jpg",
+      "bytes": 25493,
+      "sha256": "4bf3949c479eef0a5992b927a23d7192d2fcf4bbb2221c5a39578c3841e52675"
+    },
+    {
+      "path": "shoe_images/207.jpg",
+      "bytes": 40666,
+      "sha256": "24a48c91a438ef272b1995c9b8d8f672dbce9952148ca9d0e5df8d6f1c341c62"
+    },
+    {
+      "path": "shoe_images/208.jpg",
+      "bytes": 25069,
+      "sha256": "bd40f36d56906cdb6553ad361a869824192f3385500bb5bcd2153fd7b0fe641a"
+    },
+    {
+      "path": "shoe_images/209.jpg",
+      "bytes": 25992,
+      "sha256": "569d22b12a4be19077ececc146666007e29284f43a6fe510d7fb15c087c98536"
+    },
+    {
+      "path": "shoe_images/210.jpg",
+      "bytes": 26949,
+      "sha256": "f28d65871ca381a2e96875c3694fbf13ebd2e3493928e14959781e006ed89353"
+    },
+    {
+      "path": "shoe_images/211.jpg",
+      "bytes": 39148,
+      "sha256": "2942ff6f96ad33ea90417c67734dac0bc54405829722e6ae96eafc9298ca60da"
+    },
+    {
+      "path": "shoe_images/212.jpg",
+      "bytes": 24541,
+      "sha256": "064af0b114a50a1c11b9d54f04e4d724ae0b391522afc0c926ac76a8af9aa609"
+    },
+    {
+      "path": "shoe_images/213.jpg",
+      "bytes": 65861,
+      "sha256": "8445c1d0167031031b06a0f821002713887ffc7e6d1e95d538d9f11c815380e2"
+    },
+    {
+      "path": "shoe_images/214.jpg",
+      "bytes": 21822,
+      "sha256": "a69bb732afb79c76522cff78f3eaf45fa7cb1b3a5d2f34b836ee788868d11869"
+    },
+    {
+      "path": "shoe_images/215.jpg",
+      "bytes": 25337,
+      "sha256": "31619eacc1bca697e927ee2062803e6f2e55fc5101ffd50535162d36741205fe"
+    },
+    {
+      "path": "shoe_images/216.jpg",
+      "bytes": 34631,
+      "sha256": "b9a16fce39c3d3f7d876da9397beb8553ae24f7d4b708cc1d22e8f6075e3ed82"
+    },
+    {
+      "path": "shoe_images/217.jpg",
+      "bytes": 39013,
+      "sha256": "5c2d951330ac7ab1a37a22b12ba295897de4c06eeb6d27654e351783bfb73e42"
+    },
+    {
+      "path": "shoe_images/218.jpg",
+      "bytes": 25860,
+      "sha256": "5c2932dba90ca271043009fc74d843e53deb6d935e349e5c417c6fa7b41c7196"
+    },
+    {
+      "path": "shoe_images/219.jpg",
+      "bytes": 44749,
+      "sha256": "d31a58f4a2b8d7cab4e8ae9d036247f59e57aa9d8569ea98bb3690a21173523c"
+    },
+    {
+      "path": "shoe_images/220.jpg",
+      "bytes": 35284,
+      "sha256": "d47db1bc15f59e6e37ead7df18ede20ab41f147056d6583ee7fa389d7aed14ea"
+    },
+    {
+      "path": "shoe_images/221.jpg",
+      "bytes": 35806,
+      "sha256": "4615f03c60ef4f8680bb54e885f0bfc0c7b1194e9ca2697081c8318545a7cf59"
+    },
+    {
+      "path": "shoe_images/222.jpg",
+      "bytes": 41478,
+      "sha256": "a27a069900dafab3c28804de028de2239406901c3a725f360a91c69303c7c3f6"
+    },
+    {
+      "path": "shoe_images/223.jpg",
+      "bytes": 105165,
+      "sha256": "d645f927d230de7de66e4fdba88158d505db0d14b0c069a174e16a3406af8180"
+    },
+    {
+      "path": "shoe_images/224.jpg",
+      "bytes": 29630,
+      "sha256": "00dbaac9e27584b14d7cd2aa52012f0acc5cd6077dcb228f33ae26dd1510be40"
+    },
+    {
+      "path": "shoe_images/225.jpg",
+      "bytes": 24302,
+      "sha256": "91ebf90bc7f2443e3a37ea5cf2ce17a5b9e333a1bf1305e2672e23b7f17041cc"
+    },
+    {
+      "path": "shoe_images/226.jpg",
+      "bytes": 33229,
+      "sha256": "e1aa62aac2f3abee60dfa92319188980b8410fa402437d0c5d1560b02542a305"
+    },
+    {
+      "path": "shoe_images/227.jpg",
+      "bytes": 29799,
+      "sha256": "e95b37d24fb83678192bf6e3b7fadbfdac7e1cec502e19c0dded8db2c816ad1a"
+    },
+    {
+      "path": "shoe_images/228.jpg",
+      "bytes": 30789,
+      "sha256": "fbd7ec084964d9ca985b87e15f5748fc77f8bd2bb3cbc74cb11f5b6e003b6131"
+    },
+    {
+      "path": "shoe_images/229.jpg",
+      "bytes": 48296,
+      "sha256": "93e583d7b8860d658c7e30c2fb65ce7f72fc0184def01b5e4ff07af29f0c6b2c"
+    },
+    {
+      "path": "shoe_images/230.jpg",
+      "bytes": 49384,
+      "sha256": "5bfe9eab161cce0b46cbe674bf21f68bcd7591b5690874b14e6eae6751e2dae9"
+    },
+    {
+      "path": "shoe_images/231.jpg",
+      "bytes": 95894,
+      "sha256": "4f474c623d175cab1334155fc66ab74986f09a90b9f6270a992967104a9277fb"
+    },
+    {
+      "path": "shoe_images/232.jpg",
+      "bytes": 55756,
+      "sha256": "b1cee4c215c66f4bff56a4b956b61556f92b9a46d4a11c35583986ba23eb9a61"
+    },
+    {
+      "path": "shoe_images/233.jpg",
+      "bytes": 31725,
+      "sha256": "efcc1d421bf988778d799d2b94e9b7f9bb82dad1d93f319303cd8ee441e9e72d"
+    },
+    {
+      "path": "shoe_images/234.jpg",
+      "bytes": 41099,
+      "sha256": "9a9330c3cc06b8bf5caa3f9590565ebc105ad0c3e98ccc9a45f703c19cef8d24"
+    },
+    {
+      "path": "shoe_images/235.jpg",
+      "bytes": 32583,
+      "sha256": "aa4d79f5f8a045d01ed79ed88b08a6804520638647d07e7f67186460c3b9eca4"
+    },
+    {
+      "path": "shoe_images/236.jpg",
+      "bytes": 36885,
+      "sha256": "8d3121658c3c226e228e6a8d427f87674f312ba7c7a585d5d3c04a2c8bb31c0e"
+    },
+    {
+      "path": "shoe_images/237.jpg",
+      "bytes": 42002,
+      "sha256": "b9c3b0737ef14510a41cdb19998f398b52f6a1d5e0c0699aa5f0c768e5b0323e"
+    },
+    {
+      "path": "shoe_images/238.jpg",
+      "bytes": 26971,
+      "sha256": "438a41c06510521fc49b5a7d452da4a892ef82e17c5983643a86caff857cc71f"
+    },
+    {
+      "path": "shoe_images/239.jpg",
+      "bytes": 25306,
+      "sha256": "3f310c56aa1f226dd3c52d6f9a0d9173d66dbb6ade2c6e59ffe3d53c0b8e2cb6"
+    },
+    {
+      "path": "shoe_images/240.jpg",
+      "bytes": 31130,
+      "sha256": "f9be3ef7316bd42634b474d6c32b9d97eec4cbe8700422aca9c461a500045d98"
+    },
+    {
+      "path": "shoe_images/241.jpg",
+      "bytes": 35112,
+      "sha256": "bb06e4ba56a3ee5a9d0e8f4cc37564c03d6c2ca5dce922af4fdc48208dda8522"
+    },
+    {
+      "path": "shoe_images/242.jpg",
+      "bytes": 33841,
+      "sha256": "5c797aaa13b0969308ae30a66a1fad3c949829d58415ddcda17e7cb321bc95b0"
+    },
+    {
+      "path": "shoe_images/243.jpg",
+      "bytes": 29498,
+      "sha256": "d58f431121379a6eb1da296144b63a6675099e1a63ca57fd6bce4439d0c4a136"
+    },
+    {
+      "path": "shoe_images/244.jpg",
+      "bytes": 28598,
+      "sha256": "7a3e51a3a5c63251fec6c1910624c3f743a49fbbba8e8df5fc71d718d870fcd4"
+    },
+    {
+      "path": "shoe_images/245.jpg",
+      "bytes": 36684,
+      "sha256": "484cf796adabc69e6d34c5afc8bc765b505cbcfdd2c352864e016cf8414b5881"
+    },
+    {
+      "path": "shoe_images/246.jpg",
+      "bytes": 43768,
+      "sha256": "5169649b422c1e8ec2878c26da2ce4cc34ba903464a59c234e5bfb5c402e1184"
+    },
+    {
+      "path": "shoe_images/247.jpg",
+      "bytes": 36046,
+      "sha256": "1e9fb6af6d6305a0460630917df70fd98d375d083c97c07bf450c7bbf2290608"
+    },
+    {
+      "path": "shoe_images/248.jpg",
+      "bytes": 45701,
+      "sha256": "a965085ba60d2679d197d56bb74b0c400ccb0103d54e66488a8c9ca34f84c263"
+    },
+    {
+      "path": "shoe_images/249.jpg",
+      "bytes": 39870,
+      "sha256": "e267da903688bc1627191136d3eb9c7b030d16e6e866f5724b5c0f48d10dbfec"
+    },
+    {
+      "path": "shoe_images/250.jpg",
+      "bytes": 38767,
+      "sha256": "25b58f42554898a38a0b0da474b0a7201dbb9a6513386f8a20e26fb1c487236f"
+    },
+    {
+      "path": "shoe_images/251.jpg",
+      "bytes": 37878,
+      "sha256": "9a0d06a38c083ce1fe3cb6430acbabc125e6fa294488e11bccb26d6ebff12744"
+    },
+    {
+      "path": "shoe_images/252.jpg",
+      "bytes": 37948,
+      "sha256": "11608622aff6edd279c06c07a7c19a6ef9a36905532602d89c77e8517edb4611"
+    },
+    {
+      "path": "shoe_images/253.jpg",
+      "bytes": 28830,
+      "sha256": "7ca787b20e8af1f7e86e6021cf2c6a90912b50439048226d96377497b942838a"
+    },
+    {
+      "path": "shoe_images/254.jpg",
+      "bytes": 20896,
+      "sha256": "c02ced47f3d524064f804b9a8ce877d0425b84b49cbd2d4958fce9808aa9b7f5"
+    },
+    {
+      "path": "shoe_images/255.jpg",
+      "bytes": 27159,
+      "sha256": "16c7e95706300be6a90300a473167d079651d56451d5c007babc940ce518790a"
+    },
+    {
+      "path": "shoe_images/256.jpg",
+      "bytes": 25657,
+      "sha256": "88f04e868ba6543679bf38a8cb2d5b0cdc4b058d3d9b0be68831cd51d5f684c2"
+    },
+    {
+      "path": "shoe_images/257.jpg",
+      "bytes": 21668,
+      "sha256": "7f933750b1349ea53003523cda78b855b4e61f2249549068b9e516773fa7b322"
+    },
+    {
+      "path": "shoe_images/258.jpg",
+      "bytes": 22558,
+      "sha256": "6807baaff77afc5b051c7ee2dd7a1d7ae1909816cd237e1159d835495e90adb6"
+    },
+    {
+      "path": "shoe_images/259.jpg",
+      "bytes": 137086,
+      "sha256": "1f33d067c14994c7a962a2a937e33d27d233da9fb2816974a932f50153e9f4d4"
+    },
+    {
+      "path": "shoe_images/260.jpg",
+      "bytes": 20391,
+      "sha256": "f9dc980edb3ba531a1afe7dbeb961d375d2ccc3b54dd89bb78ec5ba2a59c45e1"
+    },
+    {
+      "path": "shoe_images/261.jpg",
+      "bytes": 65526,
+      "sha256": "41a23cbc886c8b0b78d6c7d2faeb3a3cd918c2a9070336588e40b91c1db81f6a"
+    },
+    {
+      "path": "shoe_images/262.jpg",
+      "bytes": 29831,
+      "sha256": "43a40bde474779fbec2923ce4260a2310630ca4b4ac424ee76acc09b847d83fe"
+    },
+    {
+      "path": "shoe_images/263.jpg",
+      "bytes": 84230,
+      "sha256": "93f93e63a41cd4a15490d63f40adbd717d97924165ec9ab4f485c2bf9f43d8dd"
+    },
+    {
+      "path": "shoe_images/264.jpg",
+      "bytes": 26204,
+      "sha256": "2be203aad02d3b857cb22292f57ef424c3b6a2c1f3e696511c347028937ab91a"
+    },
+    {
+      "path": "shoe_images/265.jpg",
+      "bytes": 42285,
+      "sha256": "91888314fa386e06090c66f932e187d0589f3f55cd3261a61b8f9cf4e2d311fa"
+    },
+    {
+      "path": "shoe_images/266.jpg",
+      "bytes": 32775,
+      "sha256": "03041880374a344b36e1a0875884675dd69b2a0a1100229fbcae3d3bf98d1dc9"
+    },
+    {
+      "path": "shoe_images/267.jpg",
+      "bytes": 34499,
+      "sha256": "f1d4e592d370f6a428f78180428e5ae481ae3ee07e502adc07fc2a712f90caac"
+    },
+    {
+      "path": "shoe_images/268.jpg",
+      "bytes": 34568,
+      "sha256": "68315a47593e3a17a70c1f18928fdf567d6ea02677800e070d5ccd7d8d9e3adb"
+    },
+    {
+      "path": "shoe_images/269.jpg",
+      "bytes": 38627,
+      "sha256": "42d4df58daf126fc59007b21d34fc9d481957eb3a58b64850502116bc023e8e4"
+    },
+    {
+      "path": "shoe_images/270.jpg",
+      "bytes": 53337,
+      "sha256": "f70edc7869a77edf62518c19d1bbe4f3d67b073c20c7c24c88a6087472b9fe17"
+    },
+    {
+      "path": "shoe_images/271.jpg",
+      "bytes": 26458,
+      "sha256": "d7d9eb7ee66d1125b8b35fa76abf9038011266ffac3e064de84163458ae646a2"
+    },
+    {
+      "path": "shoe_images/272.jpg",
+      "bytes": 27284,
+      "sha256": "4a8007885b2645b6a56fa0b9d15f6672cd9a3cf849ebbc93fa8c550c083e7d3c"
+    },
+    {
+      "path": "shoe_images/301.jpg",
+      "bytes": 41148,
+      "sha256": "55bfeaa0b4475b962c210512a4ec8db3d3525e19b9220a3c429cc5ea0307d6e7"
+    },
+    {
+      "path": "shoe_images/302.jpg",
+      "bytes": 60154,
+      "sha256": "90b27aa3aa92ffe575b118ed6659baac309cd928936e05ff0e24d26ec8a88e0d"
+    },
+    {
+      "path": "shoe_images/303.jpg",
+      "bytes": 49787,
+      "sha256": "1aaae7f58b65a74a0abfc461cfc9402fb0335af7ae17517e4b7b51a6f45a97c9"
+    },
+    {
+      "path": "shoe_images/304.jpg",
+      "bytes": 40002,
+      "sha256": "6674dd7a6f4b7ad634e081c56bac0f101b646bc072c68ece9836186ca14882bd"
+    },
+    {
+      "path": "shoe_images/305.jpg",
+      "bytes": 36536,
+      "sha256": "c1fb690ff224b28661aa007d14236705e4740aab0f31c61c44d14121c0330ac5"
+    },
+    {
+      "path": "shoe_images/306.jpg",
+      "bytes": 43390,
+      "sha256": "27639f1d9f2c9ce97ced495c380644e33926e4ebec4ccf29b5701ca91b792c30"
+    },
+    {
+      "path": "shoe_images/307.jpg",
+      "bytes": 37641,
+      "sha256": "fda285555e1ebc176273a64b6321d8760d3604b4e2587e82eabca2a5f7acbfb2"
+    },
+    {
+      "path": "shoe_images/308.jpg",
+      "bytes": 37877,
+      "sha256": "4c76f17505065cb52d547d8add5ca3602e7156c83972d3a7d4e3f2898931868d"
+    },
+    {
+      "path": "shoe_images/309.jpg",
+      "bytes": 33156,
+      "sha256": "12a404280cfeaa446efb931fc8a805f91f181153415ca92e1397e1831bf168b0"
+    },
+    {
+      "path": "shoe_images/310.jpg",
+      "bytes": 32530,
+      "sha256": "bb6173bff4f9da77c43e3bc1fdaf8827469275e7cedce85bfb1394825cbe0ee7"
+    },
+    {
+      "path": "shoe_images/311.jpg",
+      "bytes": 38324,
+      "sha256": "2256bbdce9cc64edf888405dff57594daeb37b225e2dd1af0047c91e666ea00a"
+    },
+    {
+      "path": "shoe_images/312.jpg",
+      "bytes": 42980,
+      "sha256": "164611df27156170a19b741cde647200072387e4eb5558c48fefe8d2261cde60"
+    },
+    {
+      "path": "shoe_images/313.jpg",
+      "bytes": 1575,
+      "sha256": "5bc21ccaf7404294d063a86195edc19f70b2e6e09cfba254e0610471121e6285"
+    },
+    {
+      "path": "shoe_images/314.jpg",
+      "bytes": 48449,
+      "sha256": "92244cebdaed6b974b9ceac3634332efbb430c3cf72cb8466e5c38af6184d630"
+    },
+    {
+      "path": "shoe_images/315.jpg",
+      "bytes": 34127,
+      "sha256": "94bce817463f934245ee3c57a461d4d76653247a8309a670884f2714495f3ea8"
+    },
+    {
+      "path": "shoe_images/401.jpg",
+      "bytes": 28367,
+      "sha256": "860195ede2e09684c46f97c75c76aadf999b95613555b1185ae6d7d1117807a8"
+    },
+    {
+      "path": "shoe_images/402.jpg",
+      "bytes": 38118,
+      "sha256": "617ad5a83da0f1292d4b73fcebbe616cf4d21aabe48e97761034919f382f657d"
+    },
+    {
+      "path": "shoe_images/403.jpg",
+      "bytes": 45076,
+      "sha256": "6105bc323cc2ee94891d46ac3b4cefa7d638b07c1daea246d67468b26e5cb19f"
+    },
+    {
+      "path": "shoe_images/404.jpg",
+      "bytes": 32053,
+      "sha256": "c002c70e28ddd243b926fad554d5b73e570709a7e4ba6ef0a4f34f00ce9fc64c"
+    },
+    {
+      "path": "shoe_images/405.jpg",
+      "bytes": 55563,
+      "sha256": "f4d8ab245b41a0397a86ce127ba0a2c881f185126fec78e589c81a01a5e1a797"
+    },
+    {
+      "path": "shoe_images/406.jpg",
+      "bytes": 26982,
+      "sha256": "4b532c3eeb216696030fc48b0ffa32037335f3f569ad96c72e2ba15ea8a34565"
+    },
+    {
+      "path": "shoe_images/407.jpg",
+      "bytes": 31331,
+      "sha256": "a031418a86e374cb6b2ecaa874332ed6f9d755c145fae369fcaf8ffcdae8003c"
+    },
+    {
+      "path": "shoe_images/408.jpg",
+      "bytes": 39752,
+      "sha256": "aa4c8f0c17465ef8a07b1af1485b1954790e64e4f098c380c90f8f048cfff649"
+    },
+    {
+      "path": "shoe_images/409.jpg",
+      "bytes": 19103,
+      "sha256": "059affb2f3a1d8336ed43bb7b5e737240d39db26967a59a15bed50f197208a82"
+    },
+    {
+      "path": "shoe_images/410.jpg",
+      "bytes": 19942,
+      "sha256": "7dbb9e85454d2e837d9d467cd6926195d68e9b366632743f5405acfcbd0e30d5"
+    },
+    {
+      "path": "shoe_images/411.jpg",
+      "bytes": 31469,
+      "sha256": "88c2190bee36b1146e87202ff91ce6572526a3ab10faf9a1bc4cbe41e94ce84b"
+    },
+    {
+      "path": "shoe_images/412.jpg",
+      "bytes": 35074,
+      "sha256": "4182190b75efe8ecb21a0909bc3f2db723d41072a039051d30384686b04c3f63"
+    },
+    {
+      "path": "shoe_images/413.jpg",
+      "bytes": 46405,
+      "sha256": "5fd9025aa4ce9a598bde1661dc47b97308f4b038c07fc9c6d942e11311b6b01d"
+    },
+    {
+      "path": "shoe_images/414.jpg",
+      "bytes": 29058,
+      "sha256": "14ab48083c13df2ce7bfb98810be37f6d4403b8466f41b353457284f1f3b2e89"
+    },
+    {
+      "path": "shoe_images/415.jpg",
+      "bytes": 24946,
+      "sha256": "ed32b2089b28dd1e33f057ab317f5d6b2646c2a080349d9ee09f737acc5288b4"
+    },
+    {
+      "path": "shoe_images/416.jpg",
+      "bytes": 21586,
+      "sha256": "a8d5d89c46f6e568c16fe85c72be0c7ce34a2f4b94c59c1fd4a6866dc379b96c"
+    },
+    {
+      "path": "shoe_images/417.jpg",
+      "bytes": 23626,
+      "sha256": "25bdb37290b54f059407dafc664c9f86682a745a560226a2099ecfe2d428d928"
+    },
+    {
+      "path": "shoe_images/418.jpg",
+      "bytes": 36227,
+      "sha256": "96059751a099045d8aaec090d693a9558b57bf1b044e857684a959b1aa2b463d"
+    },
+    {
+      "path": "shoe_images/419.jpg",
+      "bytes": 45935,
+      "sha256": "54bd35a48d864cc6e9ac7acdbf5408c9d5ca03642073a045edda6d37c020a963"
+    },
+    {
+      "path": "shoe_images/420.jpg",
+      "bytes": 35522,
+      "sha256": "9256b0f4f4f1a565654f669657687ae5e84ff95ee70c525404afc054b679a4c4"
+    },
+    {
+      "path": "shoe_images/421.jpg",
+      "bytes": 33466,
+      "sha256": "b559d918f793c63161fc3c7006dc9e4dc0a2d4710b079c0cf53f457f4edf8c7f"
+    },
+    {
+      "path": "shoe_images/422.jpg",
+      "bytes": 24507,
+      "sha256": "6cafec6555da1da2d27104eae8094cb767e00a4db5f50c4ed322834b6e5eac8e"
+    },
+    {
+      "path": "shoe_images/423.jpg",
+      "bytes": 29442,
+      "sha256": "948d7948cf02d8a812890014be1d8dc0784b0abae2057abd9f3188a00798b873"
+    },
+    {
+      "path": "shoe_images/424.jpg",
+      "bytes": 32080,
+      "sha256": "e5f62871f4dc28ffc08e61bd6ef5ab32af8338c69d6461e9706ff82e1e66cf3d"
+    },
+    {
+      "path": "shoe_images/425.jpg",
+      "bytes": 37248,
+      "sha256": "673e45e6511c082d6d91c8739bb55a3912bd19d3f2bbe17e5b8682569c67d8d3"
+    },
+    {
+      "path": "shoe_images/426.jpg",
+      "bytes": 31106,
+      "sha256": "97fb0dcd1d7bc001f228c2e733c778cff241b6851bee5e6408e1a6a6670f1a0c"
+    },
+    {
+      "path": "shoe_images/427.jpg",
+      "bytes": 35090,
+      "sha256": "a94e7bd08d3347207feffa9351e86e8d4d2c014f13eb482edb85dc4742b3e05c"
+    },
+    {
+      "path": "shoe_images/501.jpg",
+      "bytes": 33977,
+      "sha256": "edbd4e1a39cf2ddf8a353776fddb0f74dd25ddde1521f363f8d9feb5ae6cd84e"
+    },
+    {
+      "path": "shoe_images/502.jpg",
+      "bytes": 36737,
+      "sha256": "9ffd348e4bcd21b1afec8995b166e0cfa9b7366a0ba8a4c3d1cbea69d33e6ee4"
+    },
+    {
+      "path": "shoe_images/503.jpg",
+      "bytes": 37655,
+      "sha256": "462ebc399a28ea476ac1e9d97cd4a7d2af336d6fb9eba51fa0f788456336735f"
+    },
+    {
+      "path": "shoe_images/504.jpg",
+      "bytes": 34520,
+      "sha256": "6b1bce11cf8e002ab1def61fbb4f6712883174d5d828cfdea738ce80219fedc3"
+    },
+    {
+      "path": "shoe_images/505.jpg",
+      "bytes": 59370,
+      "sha256": "4fc8de8d2dd960ff60b53a6bde7fa770f2a4d2f554833c1a4e8e0f9f98079370"
+    },
+    {
+      "path": "shoe_images/506.jpg",
+      "bytes": 35627,
+      "sha256": "3243df0b65ebc3a2a071d360499a7caaca0c4da2ee908765fb771a8ad2acaf7f"
+    },
+    {
+      "path": "shoe_images/507.jpg",
+      "bytes": 32182,
+      "sha256": "a7a6c466589ceae0fed2ab4911bf53bac65828e0e6fd351c8274f6664fb7d7bb"
+    },
+    {
+      "path": "shoe_images/508.jpg",
+      "bytes": 48539,
+      "sha256": "58a4600349e503c27c47d5603cb86a15944e2babde03ddebfdbeb9bf22b1ef63"
+    },
+    {
+      "path": "shoe_images/509.jpg",
+      "bytes": 45714,
+      "sha256": "a55d7c09ebf623c080c5ab36a69cec732c3c41a08ca1ff8f518fcbc283a199cc"
+    },
+    {
+      "path": "shoe_images/510.jpg",
+      "bytes": 46476,
+      "sha256": "ae8bf29424efe49ab0239e2bf16409a6e0efe7ca0d0e737365357aa46cf6f0c1"
+    },
+    {
+      "path": "shoe_images/511.jpg",
+      "bytes": 38090,
+      "sha256": "bde69528b77e3b1ef14f3da8a8c78c31fa24f205b57f3f6796d599532d64649e"
+    },
+    {
+      "path": "shoe_images/512.jpg",
+      "bytes": 39547,
+      "sha256": "a8134a92ac634cd92a1d4f54e69ceee68569b25c1c26fadceb5f61ce286942d9"
+    },
+    {
+      "path": "shoe_images/513.jpg",
+      "bytes": 36758,
+      "sha256": "b80c337aaeee45cd6d96f3fac714227a9fe9f3ded518952e47dfdc4ae4472f38"
+    },
+    {
+      "path": "shoe_images/514.jpg",
+      "bytes": 34520,
+      "sha256": "6b1bce11cf8e002ab1def61fbb4f6712883174d5d828cfdea738ce80219fedc3"
+    },
+    {
+      "path": "shoe_images/515.jpg",
+      "bytes": 47080,
+      "sha256": "ab9284a1fe09c7d070b82a4308f06a877e32e617808182c62496cadbfebe3b11"
+    },
+    {
+      "path": "shoe_images/516.jpg",
+      "bytes": 39290,
+      "sha256": "b62589d377bf9486bfd670591917d13aaa399c5c69bfa88603e462c406851106"
+    },
+    {
+      "path": "shoe_images/517.jpg",
+      "bytes": 36858,
+      "sha256": "209fc9ca1bac8803f0d2e8faf9afd701494723cee80f4ec368b4830ef1315a12"
+    },
+    {
+      "path": "shoe_images/518.jpg",
+      "bytes": 41067,
+      "sha256": "57e2df6a6ffad96c95edaaf4a9af3ad8f28dae2a454f8b925b0c2221b24b4a33"
+    },
+    {
+      "path": "shoe_images/519.jpg",
+      "bytes": 19822,
+      "sha256": "0a14c7e6dd8734c6fc126eed3e3bd4b8cd103b3e479fd1c7d2f538b93a657db2"
+    },
+    {
+      "path": "shoe_images/520.jpg",
+      "bytes": 66395,
+      "sha256": "dd2234af134a60d0000036328bf4e563c1e915fa3c703afecfdcacd8e2282a0f"
+    },
+    {
+      "path": "shoe_images/521.jpg",
+      "bytes": 77926,
+      "sha256": "22ffeca4045bd5aa3a0c3b1c10886a1cd724cb77b9fe1b5b718a864f164f6a2c"
+    },
+    {
+      "path": "shoe_images/522.jpg",
+      "bytes": 38875,
+      "sha256": "500690a84e80b8acf85270024695c2a75f0e454f0b65e203ecb3fe8021b45b30"
+    },
+    {
+      "path": "shoe_images/523.jpg",
+      "bytes": 38727,
+      "sha256": "ede53c19ea58293ef2ae136a6d99e96aec6b710cc3f19ae1a54c96b1ff4859be"
+    },
+    {
+      "path": "shoe_images/524.jpg",
+      "bytes": 31780,
+      "sha256": "b95a6925c0a7fd9236ff8fccda286a1a53e6e12c32d088d442a306e5f62cc270"
+    },
+    {
+      "path": "shoe_images/525.jpg",
+      "bytes": 54680,
+      "sha256": "3203573b8d8d5c50e68ad5f49fe51997f4c1f806155551036b1afb5b17ab1a64"
+    },
+    {
+      "path": "shoe_images/526.jpg",
+      "bytes": 35040,
+      "sha256": "2d1ca5738f24570af95be49d2d2d0c87f68a5a0f9213e2f9286b07707d6a827f"
+    },
+    {
+      "path": "shoe_images/527.jpg",
+      "bytes": 37372,
+      "sha256": "64e7eabac9d32e5451b5b8a086e967f67b9509903884e278f29df5794099f006"
+    },
+    {
+      "path": "shoe_images/528.jpg",
+      "bytes": 34011,
+      "sha256": "3e13ec56978b079199e67c166c63284e97f78c9856f6a220a527235d3da44a69"
+    },
+    {
+      "path": "shoe_images/529.jpg",
+      "bytes": 33046,
+      "sha256": "9eb9c78dcb32b6e8ffda56c38e29f7cc65f444b83afc1748863c0b2a136da06f"
+    },
+    {
+      "path": "shoe_images/530.jpg",
+      "bytes": 29327,
+      "sha256": "71908582321739a7ea78f727392e8a63b6e5199eb23ef30242700d9592552baa"
+    },
+    {
+      "path": "shoe_images/601.jpg",
+      "bytes": 39645,
+      "sha256": "04d35eab0ce334779882802c6c91e1d2c19f9824e5f2414b0f7d2b3497472a5e"
+    },
+    {
+      "path": "shoe_images/602.jpg",
+      "bytes": 11294,
+      "sha256": "45d058752600637d34824fa26bd658701bc39f96b939ed23357f43d55d54b453"
+    },
+    {
+      "path": "shoe_images/603.jpg",
+      "bytes": 31877,
+      "sha256": "25cff03a473842506d0ff4d13e23e2790354d6d7ad4adcff2c8ef30ffbd01ef7"
+    },
+    {
+      "path": "shoe_images/604.jpg",
+      "bytes": 41138,
+      "sha256": "fa87110e5c0f1fb6cebb3a4fc345af0f6bb2ba818a0a7466fc08d4f2cd0b0e3f"
+    },
+    {
+      "path": "shoe_images/605.jpg",
+      "bytes": 39775,
+      "sha256": "7f375aaf37c06fff2721b7e7dbe755627bbef55e85cc29e73a1f81c6e99f844e"
+    },
+    {
+      "path": "shoe_images/606.jpg",
+      "bytes": 43206,
+      "sha256": "c6a4f990b79f608ab7b9774c046d725f9a3080be0f6686b9dc484336f6335b8f"
+    },
+    {
+      "path": "shoe_images/607.jpg",
+      "bytes": 29929,
+      "sha256": "b34e0718988805bacc56715b4d814bd78502ac6bb788a2c7e2a9d60d7d448bd4"
+    },
+    {
+      "path": "shoe_images/608.jpg",
+      "bytes": 31127,
+      "sha256": "6fc2907bb546947452a6f689a56c3bcc6f084766b591c2d9ef972421465a8e44"
+    },
+    {
+      "path": "shoe_images/609.jpg",
+      "bytes": 62355,
+      "sha256": "d849e3cc284409c09437cc9c9875602305f6fc6f807f0ba8eb95b56517b0b613"
+    },
+    {
+      "path": "shoe_images/610.jpg",
+      "bytes": 39290,
+      "sha256": "9f68f6802cf49a0515d73969c1f5569e531c7e0352259ebf04c42f76736fef32"
+    },
+    {
+      "path": "shoe_images/611.jpg",
+      "bytes": 43744,
+      "sha256": "726be3c71e014ce6e5222b324845ef6f06ce9caf66c0bc9144011b3e3f5b0b3e"
+    },
+    {
+      "path": "shoe_images/612.jpg",
+      "bytes": 22862,
+      "sha256": "fb08e743d8a48cbc12d399a26fe9143c67d75d9011f15660c7d614b1a0cb924c"
+    },
+    {
+      "path": "shoe_images/613.jpg",
+      "bytes": 25085,
+      "sha256": "bbe3ce25327f48e52d690d5615f20fe53e0b5a1ab368b99f242470499f824758"
+    },
+    {
+      "path": "shoe_images/614.jpg",
+      "bytes": 132467,
+      "sha256": "f1c0d091769804fcc4c9f6524d7f166231d37a4016a8c2b0d5142b2b1eba115e"
+    },
+    {
+      "path": "shoe_images/615.jpg",
+      "bytes": 25742,
+      "sha256": "3945421ac7100a32229d6ba0159b1278647e4b3bb9f3f9128e2d4e2ef7666c63"
+    },
+    {
+      "path": "shoe_images/616.jpg",
+      "bytes": 31856,
+      "sha256": "dc941d275c229bf2d3db95c71ce61ef1990b667adaa75e4d403e1cc56d4ef557"
+    },
+    {
+      "path": "shoe_images/617.jpg",
+      "bytes": 28101,
+      "sha256": "d843737630220e9b798a21a903bd9cb5a99983b6a8d72fdb89ab270f13fb03c4"
+    },
+    {
+      "path": "shoe_images/618.jpg",
+      "bytes": 29174,
+      "sha256": "4d967a890d598d077b5793378d72245703669ecceaf5841564c0172260f49dfd"
+    },
+    {
+      "path": "shoe_images/619.jpg",
+      "bytes": 27678,
+      "sha256": "9e133bb716ac3a7e64e1f1e7e3f5a32e53719ccecdbee24ce03ccaa1f70ea72e"
+    },
+    {
+      "path": "shoe_images/620.jpg",
+      "bytes": 30833,
+      "sha256": "98cbb7d85508703370689c1e9e04f4f02babff262643ac7c495c1d514b3cc671"
+    },
+    {
+      "path": "shoe_images/621.jpg",
+      "bytes": 26037,
+      "sha256": "2bab7d88f618be24bed4ba7b130fda1193e8861dad3c76734036dfe754cc031f"
+    },
+    {
+      "path": "shoe_images/622.jpg",
+      "bytes": 29692,
+      "sha256": "d6aaca1ee7da80ff2eb7c628d188bff220d09a93635f384147f3d35a5c61b4fe"
+    },
+    {
+      "path": "shoe_images/623.jpg",
+      "bytes": 33969,
+      "sha256": "b416d70e8b2fa67e81b3d415002bbe043c8c06df94f18ab99b63d5d1f8908acd"
+    },
+    {
+      "path": "shoe_images/624.jpg",
+      "bytes": 36844,
+      "sha256": "cedf54268c2651c1296efb1a0598e61b1847e5f79a56e128dd98214077dbb08e"
+    },
+    {
+      "path": "shoe_images/625.jpg",
+      "bytes": 37352,
+      "sha256": "5c6eb54951d2321cff8166bf3c2b3daffdc5523ba4f0e63571a0f54c8339b2d4"
+    },
+    {
+      "path": "shoe_images/626.jpg",
+      "bytes": 22453,
+      "sha256": "80038e538f47d715163e893c905080ecc43a36dbd3e1a75c56b0089a74d1ee53"
+    },
+    {
+      "path": "shoe_images/627.jpg",
+      "bytes": 26108,
+      "sha256": "289170c685ccf72ba835145d2d3409c8d5ab5cb07dad15f32d817ab58e419311"
+    },
+    {
+      "path": "shoe_images/628.jpg",
+      "bytes": 33392,
+      "sha256": "004ca728177ab934c2cfbf2379ebde08810fdaf389834260189343463a4da179"
+    },
+    {
+      "path": "shoe_images/629.jpg",
+      "bytes": 29654,
+      "sha256": "3d34ef681561d7a8e3ac2f8e23397792d54ee784c5cd1fb4146c50d724f26d08"
+    },
+    {
+      "path": "shoe_images/630.jpg",
+      "bytes": 28170,
+      "sha256": "72bcadc9fc519f4082ed7beae7a3cdcb923cfceca8da57d802aba45d36452f40"
+    },
+    {
+      "path": "shoe_images/631.jpg",
+      "bytes": 28232,
+      "sha256": "ba12b1340f3ce676815f3c6940d2b50ce9e10e410f7d6537a8b565d6c99ae45d"
+    },
+    {
+      "path": "shoe_images/632.jpg",
+      "bytes": 21511,
+      "sha256": "4b97f4b5a292f4d5a327191b56508bd32d0dc5b2cf5cedd393e73947fb1d66da"
+    },
+    {
+      "path": "shoe_images/633.jpg",
+      "bytes": 22578,
+      "sha256": "e89ce6f4e81122f8229594beb2781784ea831dd3078738c8d7f83e1857d1dee9"
+    },
+    {
+      "path": "shoe_images/634.jpg",
+      "bytes": 46741,
+      "sha256": "261d169b88a3a2a734411d2c67e35d8171980beb3c5ce6a9983de421702932ca"
+    },
+    {
+      "path": "shoe_images/635.jpg",
+      "bytes": 22349,
+      "sha256": "5c8cae1c240b6e3b7ea8e2c381d11222c4d46bdf7581d014299367d5fcd4b005"
+    },
+    {
+      "path": "shoe_images/636.jpg",
+      "bytes": 24067,
+      "sha256": "647bd98bd39d707200cb9c76cd103329477b016e48b54498975189024f3bf527"
+    },
+    {
+      "path": "shoe_images/637.jpg",
+      "bytes": 34693,
+      "sha256": "e6058c436d7f1b2e39fa8c0ee311e8ab0b026b939ced6f43b6415800261eaf8a"
+    },
+    {
+      "path": "shoe_images/638.jpg",
+      "bytes": 34331,
+      "sha256": "a72b5b8b16ced64b01eeeb20f0ee0f2573737304394b4ac0a193f7eb4d8f2c96"
+    },
+    {
+      "path": "shoe_images/639.jpg",
+      "bytes": 64495,
+      "sha256": "a5e35e1a4f0db428e7914bbc356b47dfb70ca414a11c0b9c7a58623547e5553d"
+    },
+    {
+      "path": "shoe_images/640.jpg",
+      "bytes": 19092,
+      "sha256": "267644baede1853520e0025b2fddfe52fb92e1ac39f19efd321c4eac602e980f"
+    },
+    {
+      "path": "shoe_images/641.jpg",
+      "bytes": 26283,
+      "sha256": "d3ae63bba5e33387abf9b5f2c3abbe36a9c018a5bd5c2741c067f194f10b5215"
+    },
+    {
+      "path": "shoe_images/642.jpg",
+      "bytes": 65286,
+      "sha256": "300b6501bd9ef65325c4858f465dd09f7982a8b12569c98f5cbb7be8f0ac29c7"
+    },
+    {
+      "path": "shoe_images/643.jpg",
+      "bytes": 32186,
+      "sha256": "21f0e5a15b4c4882dc0a086646359efcd29764444a067a297b9cb4c04df0c5cc"
+    },
+    {
+      "path": "shoe_images/644.jpg",
+      "bytes": 40402,
+      "sha256": "884804442e4e4e53af416ff13083b55326aa4a7a7dcdbc557b2f945ad2fa16bc"
+    },
+    {
+      "path": "shoe_recommender.py",
+      "bytes": 26108,
+      "sha256": "3373a6807bbc334a22a4ebfcbfde3e11639ceafbb1124c6acb9c0314f504f516"
+    },
+    {
+      "path": "shoes_db.csv",
+      "bytes": 58051,
+      "sha256": "d13172e402061f6d8db33d5e4eb3da0c1ea56c2ac72a0016b04f881e478db444"
+    },
+    {
+      "path": "video_to_dense.py",
+      "bytes": 28506,
+      "sha256": "ae08b903466ca8555c263e6d18ba9af8dbd677cc761a3961954c3b9146b098da"
+    },
+    {
+      "path": "변경내역_원본대비.html",
+      "bytes": 21940,
+      "sha256": "6e9d10c42e0225908a98cc6fe8abd5817ff9e336f27b6f9dd12082d116522ad9"
+    },
+    {
+      "path": "변경내역_원본대비.md",
+      "bytes": 18565,
+      "sha256": "c252bdaf66003733fa6d36478a495412287172299aa145aeb9eca71967d3ebef"
+    },
+    {
+      "path": "원본대비_파일비교.json",
+      "bytes": 78582,
+      "sha256": "48c2009e2b141bb6c6866e91746d9eb9de8ddaf41cafd086c90e4708fbbfc64e"
+    }
+  ],
+  "documentation_update": {
+    "date_kst": "2026-12-09",
+    "runtime_code_changed": true,
+    "source_zip_sha256": "ac00de64041e65bfd19a2255f2452e04fc1e0f05605d9c0910dc9e8c12bd055d",
+    "documents": [
+      "변경내역_원본대비.md",
+      "변경내역_원본대비.html",
+      "원본대비_파일비교.json"
+    ]
+  },
+  "execution_update": {
+    "frames": [
+      100
+    ],
+    "default_repeats": 1,
+    "mvs_max_frames_unchanged": 40,
+    "legacy_colab_frame_arguments": "normalized to [100] before launching conditions"
+  }
+}
